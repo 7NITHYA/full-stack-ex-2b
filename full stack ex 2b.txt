@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classifieds</title>
+  <style>
+    body { font-family: Arial; background: #eef2f3; }
+    header { background: #333; color: white; padding: 20px; text-align: center; }
+    .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 20px; }
+    .product { background: white; padding: 15px; border-radius: 8px; text-align: center; }
+    button { background: green; color: white; border: none; padding: 10px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Buy & Sell Used Products</h1>
+  </header>
+
+  <div class="products">
+    <div class="product">
+      <h3>Used Laptop</h3>
+      <p>$250</p>
+      <button>Contact Seller</button>
+    </div>
+    <div class="product">
+      <h3>Mobile Phone</h3>
+      <p>$150</p>
+      <button>Contact Seller</button>
+    </div>
+    <div class="product">
+      <h3>Bike</h3>
+      <p>$400</p>
+      <button>Contact Seller</button>
+    </div>
+  </div>
+
+</body>
+</html>
